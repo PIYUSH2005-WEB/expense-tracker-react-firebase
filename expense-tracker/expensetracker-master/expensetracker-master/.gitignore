@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# env & local config
+.env
+.env.*
+firebase-debug.log
+
+# editor/OS stuff
+.vscode/
+.DS_Store
+Thumbs.db
